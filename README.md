@@ -20,7 +20,7 @@ och kamera med telefonens vanliga behörighetsdialoger – första gången funkt
 
 ## Förutsättningar
 
-- **Node.js 22 eller nyare**
+- **Node.js 24 eller nyare (krävs av Capacitor CLI 9)**
 - **Android:** Android Studio (senaste). Det följer med JDK 21 som bygget kräver.
 - **iPhone/iPad:** en **Mac** med Xcode (senaste). iOS-appar kan inte byggas på Windows.
   Utan Mac kan ni använda en molnbyggtjänst (t.ex. Codemagic eller Ionic Appflow) – projektet i `ios/` är redo för det.
