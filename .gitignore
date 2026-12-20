@@ -1,0 +1,15 @@
+node_modules/
+dist/
+# Genereras av `npm run dev` / `npm run build` från node_modules
+public/ocr/
+.DS_Store
+
+# Hemligheter och signeringsnycklar – checka aldrig in
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+android/local.properties
+android/keystore.properties
